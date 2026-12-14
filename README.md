@@ -178,7 +178,6 @@ copyright-droitdauteur@nrcan-rncan.gc.ca
 
 Mohammad Parsa (mohammad.parsasadr@nrcan-rncan.gc.ca) 
 
-mohammad.parsasadr@nrcan-rncan.gc.ca
 
 
 [README.md](https://github.com/user-attachments/files/35036052/README.md)
