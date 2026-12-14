@@ -177,7 +177,7 @@ copyright-droitdauteur@nrcan-rncan.gc.ca
 
 ## Contact
 
-Mohammad Parsa
+Mohammad Parsa (mohammad.parsasadr@nrcan-rncan.gc.ca)
 
 mohammad.parsasadr@nrcan-rncan.gc.ca
 
