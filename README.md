@@ -1,6 +1,6 @@
 # Integrated Spatial–Classification (ISC) Evaluation for Mineral Prospectivity Modelling
 
-Implementation of the ISC framework, demonstrated through continental-scale prospectivity mapping for Mississippi Valley-type (MVT) Zn–Pb mineralization in Canada.
+Implementation of the ISC framework, demonstrated through continental-scale prospectivity modelling for Mississippi Valley-type (MVT) Zn–Pb mineralization in Canada.
 
 ISC evaluates the recovery of known mineralized cells against a weighted combination of exploration coverage and false-positive rate. The workflow compares models trained using two alternative negative-label sets and evaluates their spatial selectivity and classification performance using success-rate (SR), receiver operating characteristic (ROC), and ISC curves.
 
@@ -68,7 +68,6 @@ Place the downloaded GeoPackage in the same directory as `ISC_Implementation.ipy
 
 A value of `1` in `SetA` or `SetB` identifies membership in that negative-label set. Cells outside the selected positive and negative classes remain available for full-grid prediction and exploration-coverage calculations.
 
-Missing-data treatment follows the procedure described by Parsa et al. (2026). The complete reference and detailed predictor descriptions will be added before release.
 
 ## Installation
 
