@@ -22,21 +22,21 @@ ISC evaluates the recovery of known mineralized cells against a weighted combina
 Prospectivity maps generated using negative-label Sets A and B.
 Pink circles indicate known MVT Zn–Pb mineralization.
 
-![Prospectivity models for Sets A and B](figures/prospectivity_models.png.png)
+![Prospectivity models for Sets A and B](figures/prospectivity_models.png.png) 
 
 ### ISC evaluation
 
 Five-fold cross-validation ISC curves averaged across 50 equally
 spaced alpha values from 0 to 2.5.
 
-![Mean cross-validation ISC curves](figures/isc_curves.png.png)
+![Mean cross-validation ISC curves](figures/isc_curves.png.png) 
 
 ### Sensitivity to alpha
 
 Changes in mean cross-validation ISC AUC as the weighting
 parameter alpha increases.
 
-![ISC AUC sensitivity to alpha](figures/alpha_sensitivity.png.png)
+![ISC AUC sensitivity to alpha](figures/alpha_sensitivity.png.png) 
 
 
 | File | Description |
@@ -174,9 +174,5 @@ from Natural Resources Canada. Requests may be directed to:
 copyright-droitdauteur@nrcan-rncan.gc.ca 
 
 ## Contact
-Mohammad Parsa (mohammad.parsasadr@nrcan-rncan.gc.ca) 
-
-
-
-
+Mohammad Parsa (mohammad.parsasadr@nrcan-rncan.gc.ca)  
 
