@@ -61,7 +61,7 @@ Place the downloaded GeoPackage in the same directory as `ISC_Implementation.ipy
 | `F_22` | Binary predictor representing sedimentary bedrock geological polygons |
 | `longitude`, `latitude` | Geographic coordinates used for visualization and H3 indexing |
 | `target` | Positive-label indicator, with `1` identifying a cell hosting known MVT Zn–Pb mineralization |
-| `SetA` | Negative-label indicator for Set A, derived from selected magmatic mineralization |
+| `SetA` | Negative-label indicator for Set A, derived from randomly selected locations at least 100 km from known MVT Zn–Pb mineralization  |
 | `SetB` | Negative-label indicator for Set B, derived from randomly selected locations at least 100 km from known MVT Zn–Pb mineralization |
 | `GProvince` | Geological province attribute |
 | `geometry` | H3 cell polygon geometry |
