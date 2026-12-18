@@ -110,9 +110,7 @@ Open `ISC_Implementation.ipynb`, select the Python environment containing the de
 4. Train and evaluate the two modelling strategies using five-fold cross-validation.
 5. Plot ROC, SR, ISC, and alpha-sensitivity curves from saved evaluation results.
 6. Map the final prospectivity scores for Set A and Set B.
-7. Combine the two prospectivity maps into a two-row figure.
 
-The evaluation-plotting section reads saved results and can be rerun after modelling has completed. The mapping section requires the `cube` object containing the final prospectivity scores.
 
 ## Modelling and evaluation settings
 
@@ -145,7 +143,7 @@ The notebook saves evaluation tables, curve summaries, cross-validation scores, 
 - `cube_with_cv_and_final_scores.pkl`
 - `prospectivity_model_A.npy` and `prospectivity_model_B.npy`, when final fitting is enabled
 
-Evaluation figures and prospectivity maps are saved in the notebook's working directory by the current implementation. Full-grid modelling and high-resolution figure generation require sufficient memory and processing time. Hardware requirements and runtime will be documented after a clean-environment run.
+Evaluation figures and prospectivity maps are saved in the notebook's working directory by the current implementation. Full-grid modelling and high-resolution figure generation require sufficient memory and processing time. 
 
 ## Reproducibility
 
