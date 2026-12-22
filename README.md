@@ -2,7 +2,7 @@
 
 This repository presents the implementation of the Integrated Spatial–Classification (ISC) evaluation framework, which is demonstrated through the prospectivity modelling of Mississippi Valley-type (MVT) Zn–Pb mineralization in Canada.
 
-ISC evaluates the recovery of known mineralized cells against a weighted combination of exploration coverage and false-positive rate. The workflow compares models trained using two alternative negative-label sets and evaluates their spatial selectivity and classification performance using success-rate (SR), receiver operating characteristic (ROC), and ISC curves. 
+ISC evaluates the recovery of known mineralized cells against a weighted combination of exploration coverage and false-positive rate. The workflow compares models trained using two alternative negative-label sets and evaluates their spatial selectivity and classification performance using success-rate (SR), receiver operating characteristic (ROC), and ISC curves.  
 
 ## Associated manuscript
 
