@@ -48,11 +48,7 @@ parameter alpha increases.
 
 ## Dataset
 
-The input dataset, `H3Polygon4ISC.gpkg`, is a polygon GeoPackage containing 1,820,346 H3 cells across the Canadian study region. The grid uses H3 resolution 7, and the polygon geometry is stored in EPSG:3978.
-
-**Download:** [Data download link to be added]
-
-Place the downloaded GeoPackage in the same directory as `ISC_Implementation.ipynb`. The current notebook reads the filename directly from its working directory.
+The input dataset, `H3Polygon4ISC.gpkg`, is a polygon GeoPackage containing 1,820,346 H3 cells across the Canadian study region. The grid uses H3 resolution 7, and the polygon geometry is stored in EPSG:3978. Place the downloaded GeoPackage in the same directory as `ISC_Implementation.ipynb`. The current notebook reads the filename directly from its working directory.
 
 | Field | Description |
 | --- | --- |
@@ -149,9 +145,6 @@ Evaluation figures and prospectivity maps are saved in the notebook's working di
 
 Fixed random seeds are defined in the notebook. Exact package versions and the configuration used for the manuscript results should accompany the published release. The current notebook specifies 10 ensemble members, which should be checked against the manuscript before publication.
 
-## Citation
-
-The manuscript citation will be updated following publication.
 
 ## Licence
 
