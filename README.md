@@ -1,13 +1,13 @@
 # The Integrated Spatial–Classification (ISC) Evaluation Framework for Mineral Prospectivity Modelling
 
-This repository presents the implementation of the Integrated Spatial–Classification (ISC) evaluation framework, which is demonstrated through the prospectivity modelling of Mississippi Valley-type (MVT) Zn–Pb mineralization in Canada.
-
-ISC evaluates the recovery of known mineralized cells against a weighted combination of exploration coverage and false-positive rate. The workflow compares models trained using two alternative negative-label sets and evaluates their spatial selectivity and classification performance using success-rate (SR), receiver operating characteristic (ROC), and ISC curves.  
-
-## Associated manuscript
+This repository provides the implementation of the Integrated Spatial–Classification (ISC) evaluation framework, demonstrated through a case study of mineral prospectivity modelling for Mississippi Valley-type (MVT) Zn–Pb mineralization in Canada. The methodological foundations and application of the ISC framework are detailed in the following publication:
 
 Mohammad Parsa, Steven E. Zhang, Renato Cumani, A Unified Evaluation Framework for Data-Driven Mineral Prospectivity Modelling,
 Applied Computing and Geosciences, https://doi.org/10.1016/j.acags.2026.100445.
+
+ISC evaluates the recovery of known mineralized cells against a weighted combination of exploration coverage and false-positive rate. The workflow compares models trained using two alternative negative-label sets and evaluates their spatial selectivity and classification performance using success-rate (SR), receiver operating characteristic (ROC), and ISC curves.  
+
+
 
 ## Contents
 
