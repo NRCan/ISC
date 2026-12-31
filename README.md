@@ -6,11 +6,8 @@ ISC evaluates the recovery of known mineralized cells against a weighted combina
 
 ## Associated manuscript
 
-**Title:** A Unified Evaluation Framework for Data-Driven Mineral Prospectivity Modelling
-
-**Authors:** Mohammad Parsa, Steven E. Zhang, and Renato Cumani
-
-**Status:** Under review. Publication details and the article DOI will be added when available.
+Mohammad Parsa, Steven E. Zhang, Renato Cumani, A Unified Evaluation Framework for Data-Driven Mineral Prospectivity Modelling,
+Applied Computing and Geosciences, https://doi.org/10.1016/j.acags.2026.100445.
 
 ## Contents
 
